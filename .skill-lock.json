@@ -64,6 +64,16 @@
       "sourceUrl": "https://github.com/JuliusBrussee/caveman.git",
       "updatedAt": "2026-07-22T11:57:08.239Z"
     },
+    "extract-taste": {
+      "commit": "aa3806d9817883d1c9d7a0a31d14d22d2da06571",
+      "installedAt": "2026-12-10T00:24:23.472Z",
+      "skillFolderHash": "8ce63ca5473c101e4105e540b369308aeed4b2b5",
+      "skillPath": "skills/extract-taste/SKILL.md",
+      "source": "ibelick/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/ibelick/skills.git",
+      "updatedAt": "2026-12-10T00:24:23.472Z"
+    },
     "find-skills": {
       "installedAt": "2026-02-28T12:40:20.285Z",
       "skillFolderHash": "76a98a285cb0434f3d39e1a873823556330e398b",
