@@ -1,0 +1,9 @@
+{
+  "name": "record-demo",
+  "type": "module",
+  "private": true,
+  "dependencies": {
+    "playwright": "1.57.0",
+    "sharp": "0.34.4"
+  }
+}
